@@ -1,0 +1,21 @@
+# Rust / Soroban build artifacts
+target/
+**/*.rs.bk
+
+# Next.js / Node
+web/node_modules/
+web/.next/
+web/.vercel/
+web/out/
+
+# Secrets & local env (NEVER commit)
+.env
+.env.*
+web/.env
+web/.env.*
+!web/.env.example
+*.key
+*.pem
+
+# Internal hackathon submission packet
+SUBMISSION.md
